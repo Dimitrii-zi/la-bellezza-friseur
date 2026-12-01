@@ -1,0 +1,439 @@
+<!doctype html>
+<html lang="de-AT">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="La Bellezza Friseur in Thalheim bei Wels: Schnitt, Farbe, Balayage und Hochsteckfrisuren. Persönliche Beratung, ruhige Atmosphäre, Termine nach telefonischer Vereinbarung."
+    />
+    <title>La Bellezza Friseur · Friseursalon in Thalheim bei Wels</title>
+    <link rel="icon" type="image/png" href="favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <script type="module" src="/src/main.js"></script>
+  </head>
+  <body id="top">
+    <a class="skip-link" href="#leistungen">Zum Inhalt springen</a>
+
+    <div class="topbar">
+      <div class="topbar__inner">
+        <span>Thalheim bei Wels · Oberösterreich</span>
+        <span class="topbar__hours">Di – Fr 09:00 – 18:00 · Sa 09:00 – 14:00</span>
+        <a href="tel:+436763969515">+43 676 396 95 15</a>
+      </div>
+    </div>
+
+    <header class="site-header" id="header">
+      <div class="site-header__inner">
+        <a class="brand" href="#top" aria-label="La Bellezza Friseur – zur Startseite">
+          <img class="brand__mark" src="logo-mark.png" alt="" width="61" height="46" />
+          <span class="brand__type">
+            <img
+              class="brand__wordmark"
+              src="logo-wordmark.png"
+              alt="La Bellezza"
+              width="112"
+              height="19"
+            />
+            <span class="brand__sub">Friseur · Thalheim bei Wels</span>
+          </span>
+        </a>
+
+        <nav class="nav" aria-label="Hauptnavigation">
+          <a href="#salon">Salon</a>
+          <a href="#leistungen">Leistungen</a>
+          <a href="#schwerpunkte">Schwerpunkte</a>
+          <a href="#kontakt">Kontakt</a>
+        </nav>
+
+        <div class="site-header__actions">
+          <a class="btn btn--solid btn--small" href="tel:+436763969515">Termin vereinbaren</a>
+          <button
+            class="menu-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="mobile-menu"
+            aria-label="Menü öffnen"
+          >
+            <span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <nav class="mobile-menu__nav" aria-label="Mobile Navigation">
+        <a href="#salon"><span>01</span>Salon</a>
+        <a href="#leistungen"><span>02</span>Leistungen</a>
+        <a href="#schwerpunkte"><span>03</span>Schwerpunkte</a>
+        <a href="#kontakt"><span>04</span>Kontakt</a>
+      </nav>
+      <div class="mobile-menu__foot">
+        <p class="eyebrow">Termine</p>
+        <a class="mobile-menu__phone" href="tel:+436763969515">+43 676 396 95 15</a>
+        <p>Traunufer Arkade 1, 4600 Thalheim bei Wels</p>
+      </div>
+    </div>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero__text">
+          <p class="eyebrow reveal">Friseursalon in Thalheim bei Wels</p>
+          <h1 id="hero-title" class="reveal" data-delay="1">
+            Haare, die<br />
+            zu Ihnen <em>passen.</em>
+          </h1>
+          <p class="hero__lead reveal" data-delay="2">
+            Bei La Bellezza nehmen wir uns Zeit: für den Schnitt, der zu Ihrem Gesicht passt,
+            für Farbe, die im Alltag funktioniert, und für eine Beratung, die zuhört, bevor
+            die Schere ansetzt.
+          </p>
+          <div class="hero__actions reveal" data-delay="3">
+            <a class="btn btn--solid" href="tel:+436763969515">Termin vereinbaren</a>
+            <a class="btn btn--ghost" href="#leistungen">Leistungen &amp; Preise</a>
+          </div>
+          <dl class="hero__facts reveal" data-delay="4">
+            <div>
+              <dt>Beratung</dt>
+              <dd>immer inklusive</dd>
+            </div>
+            <div>
+              <dt>Termine</dt>
+              <dd>nach telefonischer Absprache</dd>
+            </div>
+            <div>
+              <dt>Umgebung</dt>
+              <dd>ruhig, hell, ohne Hetze</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero__art reveal">
+          <div class="lockup">
+            <img
+              class="lockup__mark"
+              src="logo-mark.png"
+              alt="Logo von La Bellezza: fließende Haarsträhnen um ein Frauenprofil, flankiert von Schere und Kamm"
+              width="447"
+              height="331"
+            />
+            <img
+              class="lockup__wordmark"
+              src="logo-wordmark.png"
+              alt="La Bellezza"
+              width="447"
+              height="74"
+            />
+            <p class="lockup__sub">Friseur</p>
+          </div>
+          <p class="hero__art-note"><span>Schnitt</span><span>Farbe</span><span>Styling</span></p>
+        </div>
+      </section>
+
+      <div class="ticker" aria-hidden="true">
+        <div class="ticker__track">
+          <span>Schnitt</span><i></i><span>Farbe</span><i></i><span>Balayage</span><i></i
+          ><span>Hochstecken</span><i></i><span>Pflege</span><i></i><span>Beratung</span><i></i>
+          <span>Schnitt</span><i></i><span>Farbe</span><i></i><span>Balayage</span><i></i
+          ><span>Hochstecken</span><i></i><span>Pflege</span><i></i><span>Beratung</span><i></i>
+        </div>
+      </div>
+
+      <section class="section section--salon" id="salon" aria-labelledby="salon-title">
+        <div class="section__inner">
+          <div class="salon__head">
+            <div>
+              <p class="eyebrow reveal">Der Salon</p>
+              <h2 id="salon-title" class="reveal" data-delay="1">
+                Ein kleiner Salon<br />mit viel <em>Zeit.</em>
+              </h2>
+            </div>
+            <div class="salon__intro">
+              <p class="reveal" data-delay="2">
+                La Bellezza ist kein Laufband. Bei uns sitzen Sie in einem hellen, ruhigen Raum,
+                mit einem Kaffee in der Hand und einer Stylistin, die sich Ihr Haar zuerst
+                ansieht – und dann fragt, was Sie sich vorstellen.
+              </p>
+              <p class="reveal" data-delay="3">
+                Wir arbeiten mit Schnitten, die nach zwei Wochen noch sitzen, mit Farben, die
+                zum Hautton passen, und mit Produkten, die wir selbst verwenden. Was wir nicht
+                empfehlen würden, kommt Ihnen auch nicht in die Haare.
+              </p>
+            </div>
+          </div>
+
+          <ul class="values reveal" data-delay="1">
+            <li>
+              <span class="values__num">01</span>
+              <h3>Beratung, die zuhört</h3>
+              <p>Vor jedem Termin klären wir Form, Länge und Pflegeaufwand – ehrlich und ohne Verkaufsdruck.</p>
+            </li>
+            <li>
+              <span class="values__num">02</span>
+              <h3>Handwerk mit Erfahrung</h3>
+              <p>Schnitt, Farbe und Hochstecken aus einer Hand, mit Blick für Details und einem sauberen Ergebnis.</p>
+            </li>
+            <li>
+              <span class="values__num">03</span>
+              <h3>Zeit für jeden Termin</h3>
+              <p>Wir planen großzügig, damit niemand warten muss – und Sie ohne Eile wieder gehen können.</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section section--services" id="leistungen" aria-labelledby="services-title">
+        <div class="section__inner">
+          <header class="section__head">
+            <div>
+              <p class="eyebrow reveal">Leistungen</p>
+              <h2 id="services-title" class="reveal" data-delay="1">
+                Was wir für Ihr Haar <em>tun.</em>
+              </h2>
+            </div>
+            <p class="section__note reveal" data-delay="2">
+              Alle Preise sind Richtpreise und richten sich nach Haarlänge und Aufwand.
+              Die Beratung ist immer inklusive.
+            </p>
+          </header>
+
+          <div class="price-groups">
+            <div class="price-group reveal">
+              <h3>Damen</h3>
+              <ul class="price-list">
+                <li class="price">
+                  <span class="price__name">Waschen, Schneiden, Föhnen</span>
+                  <span class="price__value">ab 48 €</span>
+                </li>
+                <li class="price">
+                  <span class="price__name">Kurzhaarschnitt</span>
+                  <span class="price__value">ab 42 €</span>
+                </li>
+                <li class="price">
+                  <span class="price__name">Nachschnitt, trocken</span>
+                  <span class="price__value">ab 34 €</span>
+                </li>
+                <li class="price">
+                  <span class="price__name">Föhnen &amp; Finish</span>
+                  <span class="price__value">ab 32 €</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="price-group reveal" data-delay="1">
+              <h3>Herren &amp; Kinder</h3>
+              <ul class="price-list">
+                <li class="price">
+                  <span class="price__name">Herrenhaarschnitt</span>
+                  <span class="price__value">ab 32 €</span>
+                </li>
+                <li class="price">
+                  <span class="price__name">Maschinenschnitt</span>
+                  <span class="price__value">ab 22 €</span>
+                </li>
+                <li class="price">
+                  <span class="price__name">Kinder bis 12 Jahre</span>
+                  <span class="price__value">ab 22 €</span>
+                </li>
+                <li class="price">
+                  <span class="price__name">Bart &amp; Konturen</span>
+                  <span class="price__value">ab 18 €</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="price-group reveal" data-delay="2">
+              <h3>Farbe &amp; Styling</h3>
+              <ul class="price-list">
+                <li class="price">
+                  <span class="price__name">Ansatzfarbe</span>
+                  <span class="price__value">ab 58 €</span>
+                </li>
+                <li class="price">
+                  <span class="price__name">Balayage &amp; Strähnen</span>
+                  <span class="price__value">ab 95 €</span>
+                </li>
+                <li class="price">
+                  <span class="price__name">Glossing &amp; Farbauffrischung</span>
+                  <span class="price__value">ab 45 €</span>
+                </li>
+                <li class="price">
+                  <span class="price__name">Dauerwelle</span>
+                  <span class="price__value">ab 85 €</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="price-group reveal" data-delay="3">
+              <h3>Anlass &amp; Pflege</h3>
+              <ul class="price-list">
+                <li class="price">
+                  <span class="price__name">Hochstecken</span>
+                  <span class="price__value">ab 75 €</span>
+                </li>
+                <li class="price">
+                  <span class="price__name">Brautstyling inkl. Probe</span>
+                  <span class="price__value">ab 140 €</span>
+                </li>
+                <li class="price">
+                  <span class="price__name">Intensivpflege-Kur</span>
+                  <span class="price__value">ab 25 €</span>
+                </li>
+                <li class="price">
+                  <span class="price__name">Make-up</span>
+                  <span class="price__value">ab 45 €</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="services__foot reveal">
+            <p>
+              Für Hochzeiten, Fototermine und größere Anlässe bitten wir um eine kurze
+              Voranmeldung – so planen wir genug Zeit ein.
+            </p>
+            <a class="btn btn--solid" href="tel:+436763969515">Termin vereinbaren</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--focus" id="schwerpunkte" aria-labelledby="focus-title">
+        <div class="section__inner">
+          <header class="section__head section__head--center">
+            <p class="eyebrow eyebrow--center reveal">Schwerpunkte</p>
+            <h2 id="focus-title" class="reveal" data-delay="1">Wofür Sie zu uns <em>kommen.</em></h2>
+          </header>
+
+          <div class="focus-grid">
+            <article class="focus-card reveal">
+              <span class="focus-card__index">01</span>
+              <h3>Balayage &amp; Farbe</h3>
+              <p>
+                Weiche Verläufe, die mit dem Haar wachsen – kein harter Ansatz nach sechs
+                Wochen. Wir mischen die Töne auf Ihren Hautton.
+              </p>
+              <span class="focus-card__rule"></span>
+            </article>
+
+            <article class="focus-card reveal" data-delay="1">
+              <span class="focus-card__index">02</span>
+              <h3>Braut &amp; Anlass</h3>
+              <p>
+                Hochsteckfrisuren mit Probe: Wir probieren die Form vorher aus, damit am Tag
+                selbst alles sitzt – auch nach vielen Stunden.
+              </p>
+              <span class="focus-card__rule"></span>
+            </article>
+
+            <article class="focus-card reveal" data-delay="2">
+              <span class="focus-card__index">03</span>
+              <h3>Schnitt &amp; Pflege</h3>
+              <p>
+                Schnitte, die zu Ihrem Alltag passen: wenig Aufwand am Morgen, viel Form über
+                Wochen. Dazu eine Pflege, die hält, was sie verspricht.
+              </p>
+              <span class="focus-card__rule"></span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--contact" id="kontakt" aria-labelledby="contact-title">
+        <div class="section__inner grid-2 grid-2--contact">
+          <div class="contact__text">
+            <p class="eyebrow reveal">Termin &amp; Kontakt</p>
+            <h2 id="contact-title" class="reveal" data-delay="1">
+              Rufen Sie kurz an –<br />wir finden einen <em>Termin.</em>
+            </h2>
+            <p class="reveal" data-delay="2">
+              Am schnellsten geht es telefonisch. Wenn Sie unsicher sind, wie viel Zeit Ihr
+              Wunsch braucht, sagen Sie einfach, was Sie sich vorstellen – wir planen es
+              gemeinsam ein.
+            </p>
+
+            <div class="contact__details reveal" data-delay="3">
+              <div>
+                <p class="contact__label">Adresse</p>
+                <p>
+                  La Bellezza Friseur<br />Traunufer Arkade 1<br />4600 Thalheim bei Wels
+                </p>
+                <p class="contact__hint">im Traunufer Arkade Business Center</p>
+              </div>
+              <div>
+                <p class="contact__label">Telefon</p>
+                <p><a href="tel:+436763969515">+43 676 396 95 15</a></p>
+                <p class="contact__label">Instagram</p>
+                <p>
+                  <a
+                    href="https://www.instagram.com/la_bellezza4600/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >@la_bellezza4600</a
+                  >
+                </p>
+              </div>
+            </div>
+
+            <div class="contact__actions reveal" data-delay="4">
+              <a class="btn btn--solid" href="tel:+436763969515">Anrufen</a>
+              <a
+                class="btn btn--ghost"
+                href="https://www.google.com/maps/search/?api=1&amp;query=Traunufer+Arkade+1%2C+4600+Thalheim+bei+Wels"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Route planen</a
+              >
+            </div>
+          </div>
+
+          <div class="hours reveal">
+            <h3>Öffnungszeiten</h3>
+            <ul class="hours__list">
+              <li><span>Montag</span><span>geschlossen</span></li>
+              <li><span>Dienstag – Freitag</span><span>09:00 – 18:00</span></li>
+              <li><span>Samstag</span><span>09:00 – 14:00</span></li>
+              <li><span>Sonntag</span><span>geschlossen</span></li>
+            </ul>
+            <p class="hours__note">
+              Termine außerhalb der Öffnungszeiten – etwa für Hochzeiten – sind nach
+              Absprache möglich.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <div class="site-footer__brand">
+          <img class="brand__mark" src="logo-mark.png" alt="" width="48" height="36" />
+          <span class="brand__type">
+            <img
+              class="brand__wordmark"
+              src="logo-wordmark.png"
+              alt="La Bellezza"
+              width="91"
+              height="15"
+            />
+            <span class="brand__sub">Friseur · Thalheim bei Wels</span>
+          </span>
+        </div>
+        <nav class="site-footer__nav" aria-label="Fußnavigation">
+          <a href="#salon">Salon</a>
+          <a href="#leistungen">Leistungen</a>
+          <a href="#schwerpunkte">Schwerpunkte</a>
+          <a href="#kontakt">Kontakt</a>
+          <a href="https://www.instagram.com/la_bellezza4600/" target="_blank" rel="noopener noreferrer"
+            >Instagram</a
+          >
+        </nav>
+        <p class="site-footer__legal">© <span id="year">2026</span> La Bellezza Friseur</p>
+      </div>
+    </footer>
+  </body>
+</html>
